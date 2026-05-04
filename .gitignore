@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+
+# Env files
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
