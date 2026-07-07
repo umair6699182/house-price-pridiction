@@ -254,9 +254,3 @@ Add user authentication
 Author
 
 Developed by Umair Malik.
-
-
-Replace this line:
-
-```md
-https://github.com/umair6699182/house-price-prediction.git
